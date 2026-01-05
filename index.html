@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taş Kağıt Makas Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Taş Kağıt Makas</h1>
+    
+        <div class="skor-tablosu">
+            <div class="skor-kart">
+                <h3>Sen</h3>
+                <div class="skor" id="kullanici-skor">0</div>
+            </div>
+            <div class="skor-kart">
+                <h3>Oyun Sayısı</h3>
+                <div class="skor" id="oyun-sayisi">0</div>
+            </div>
+            <div class="skor-kart">
+                <h3>Bilgisayar</h3>
+                <div class="skor" id="bilgisayar-skor">0</div>
+            </div>
+        </div>
+
+        
+        <div class="oyun-alani">
+            <div class="oyuncu">
+                <h2>Sen</h2>
+                <div class="secim-gosterge" id="kullanici-secim">❓</div>
+            </div>
+            
+            <div class="vs">VS</div>
+            
+            <div class="oyuncu">
+                <h2>Bilgisayar</h2>
+                <div class="secim-gosterge" id="bilgisayar-secim">❓</div>
+            </div>
+        </div>
+
+      
+        <div class="sonuc" id="sonuc">Bir seçim yap!</div>
+
+        <div class="secim-butonlari">
+            <button class="secim-btn" onclick="oyunOyna('taş')" title="Taş">
+                <span class="emoji">✊</span>
+                <span>Taş</span>
+            </button>
+            <button class="secim-btn" onclick="oyunOyna('kağıt')" title="Kağıt">
+                <span class="emoji">✋</span>
+                <span>Kağıt</span>
+            </button>
+            <button class="secim-btn" onclick="oyunOyna('makas')" title="Makas">
+                <span class="emoji">✌️</span>
+                <span>Makas</span>
+            </button>
+        </div>
+
+        <button class="sifirla-btn" onclick="sifirla()">🔄 Sıfırla</button>
+
+        <div class="kurallar">
+            <h3>📖 Oyun Kuralları</h3>
+            <ul>
+                <li>✊ Taş, makası yener</li>
+                <li>✋ Kağıt, taşı yener</li>
+                <li>✌️ Makas, kağıdı yener</li>
+            </ul>
+        </div>
+
+        <div class="gecmis-container">
+            <h3>📊 Oyun Geçmişi</h3>
+            <div class="oyun-gecmisi" id="oyun-gecmisi"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
